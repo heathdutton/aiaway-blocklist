@@ -1,0 +1,11 @@
+# aiaway: AI tools tied to sexual deepfakes or sexual content about children
+# https://github.com/heathdutton/aiaway-blocklist
+# Block each one with its subdomains.
+a2e.ai
+chub.ai
+grok.com
+grok.me
+grok.x.com
+grokusercontent.com
+muah.ai
+x.ai

@@ -1,0 +1,26 @@
+# Every tool on the list, and why. build.py turns this into lists/. A domain covers all of its subdomains.
+
+[[tool]]
+name = "A2E"
+domains = ["a2e.ai"]
+why = "Florida's attorney general is suing its owner, alleging it turns photos of real people, children included, into sexual images."
+source = "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-charges-against-osceola-county-predator-100-counts"
+
+[[tool]]
+name = "Chub AI"
+domains = ["chub.ai"]
+why = "Fortune found more than 500 chatbot scenarios about sexually exploiting children."
+source = "https://fortune.com/longform/meta-openai-uncensored-ai-companions-child-pornography/"
+
+[[tool]]
+name = "Grok"
+# grok.x.com is Grok's own host on X, so X itself keeps working.
+domains = ["grok.com", "x.ai", "grokusercontent.com", "grok.me", "grok.x.com"]
+why = "Canada's Privacy Commissioner found it made sexual deepfakes of real people without consent or working safeguards."
+source = "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2026/pipeda-2026-004/"
+
+[[tool]]
+name = "Muah AI"
+domains = ["muah.ai"]
+why = "404 Media found leaked prompts where users tried to generate child abuse material."
+source = "https://www.404media.co/hacked-ai-girlfriend-data-shows-prompts-describing-child-sexual-abuse-2/"
